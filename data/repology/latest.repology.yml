@@ -89,6 +89,17 @@
     - pavol@rusnak.io
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: gotty
+  visiblename: gotty
+  version: 1.11.0
+  origversion: null
+  status: newest
+  summary: Share your terminal as a web application
+  maintainers:
+    - pavol@rusnak.io
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: gotty
   visiblename: gotty

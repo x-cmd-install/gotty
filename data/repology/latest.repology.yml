@@ -1,3 +1,36 @@
+- repo: nix_stable_25_05
+  srcname: gotty
+  visiblename: gotty
+  version: 1.5.0
+  origversion: null
+  status: outdated
+  summary: Share your terminal as a web application
+  maintainers:
+    - pavol@rusnak.io
+  licenses:
+    - MIT
+- repo: nix_stable_25_11
+  srcname: gotty
+  visiblename: gotty
+  version: 1.6.0
+  origversion: null
+  status: outdated
+  summary: Share your terminal as a web application
+  maintainers:
+    - pavol@rusnak.io
+  licenses:
+    - MIT
+- repo: nix_stable_24_11
+  srcname: gotty
+  visiblename: gotty
+  version: 1.5.0
+  origversion: null
+  status: outdated
+  summary: Share your terminal as a web application
+  maintainers:
+    - pavol@rusnak.io
+  licenses:
+    - MIT
 - repo: aur
   srcname: gotty-bin
   binname: gotty-bin
@@ -27,7 +60,7 @@
   binname: gotty
   visiblename: www/gotty
   version: 1.11.0
-  origversion: 1.11.0_1
+  origversion: 1.11.0_2
   status: newest
   summary: Command line tool that turns your CLI tools into web applications
   maintainers:
@@ -38,39 +71,6 @@
   srcname: gotty
   visiblename: gotty
   version: 1.5.0
-  origversion: null
-  status: outdated
-  summary: Share your terminal as a web application
-  maintainers:
-    - pavol@rusnak.io
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
-  srcname: gotty
-  visiblename: gotty
-  version: 1.5.0
-  origversion: null
-  status: outdated
-  summary: Share your terminal as a web application
-  maintainers:
-    - pavol@rusnak.io
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: gotty
-  visiblename: gotty
-  version: 1.5.0
-  origversion: null
-  status: outdated
-  summary: Share your terminal as a web application
-  maintainers:
-    - pavol@rusnak.io
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: gotty
-  visiblename: gotty
-  version: 1.6.0
   origversion: null
   status: outdated
   summary: Share your terminal as a web application

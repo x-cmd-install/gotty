@@ -24,6 +24,16 @@ Total: **12,898** lines of code across **114** files in the top 5 languages.
 | Happy | 444 | 0 | 47 | 2 |
 | Python | 309 | 2 | 66 | 2 |
 
+## OpenSSF Scorecard
+
+Overall score: **1.7 / 10**
+
+Lowest-scoring checks:
+
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (-1/10) — No tokens found
+- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+
 ## Source
 
 - **Upstream**: <https://github.com/yudai/gotty>
@@ -37,7 +47,7 @@ Total: **12,898** lines of code across **114** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 19,554 · **Forks**: 1,403 · **Open issues**: 247 · **Contributors**: 23
+- **Stars**: 19,555 · **Forks**: 1,402 · **Open issues**: 247 · **Contributors**: 23
 
 ## Totals (cumulative)
 
@@ -47,12 +57,12 @@ Total: **12,898** lines of code across **114** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 0 | 3 | 0 | 0 | 0 |
-| last60d | 2026-10-20 | 0 | 0 | 3 | 0 | 0 | 0 |
-| 90d | 2026-09-20 | 0 | 0 | 4 | 0 | 0 | 0 |
-| last180d | 2026-06-22 | 0 | 0 | 4 | 0 | 0 | 0 |
-| 360d | 2025-12-24 | 0 | 0 | 4 | 0 | 0 | 0 |
-| last720d | 2024-12-29 | 0 | 0 | 5 | 1 | 3 | 0 |
+| 30d | 2026-11-20 | 0 | 0 | 3 | 0 | 0 | 0 |
+| last60d | 2026-10-21 | 0 | 0 | 3 | 0 | 0 | 0 |
+| 90d | 2026-09-21 | 0 | 0 | 4 | 0 | 0 | 0 |
+| last180d | 2026-06-23 | 0 | 0 | 4 | 0 | 0 | 0 |
+| 360d | 2025-12-25 | 0 | 0 | 4 | 0 | 0 | 0 |
+| last720d | 2024-12-30 | 0 | 0 | 5 | 1 | 3 | 0 |
 
 ## Release assets
 
@@ -82,4 +92,4 @@ Install metadata for gotty lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:04:14Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:44:40Z._

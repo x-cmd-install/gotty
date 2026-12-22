@@ -1,0 +1,160 @@
+about:
+  description: "Share your terminal as a web application"
+  license: MIT
+  homepage: 
+  head: a080c85
+  archived: false
+  latestVersion: "v2.0.0-alpha.3"
+  latestRelease: "v1.0.1"
+  latestPrerelease: "v2.0.0-alpha.3"
+  collectedAt: 2026-12-22T06:31:54Z
+timeline:
+  created: 2015-08-16
+  lastCommit: 2017-12-13
+  lastVersion: 2017-12-13
+  lastRelease: 2017-08-08
+  lastPrerelease: 2017-12-13
+popularity:
+  star: 19551
+  watcher: 317
+  fork: 1401
+  release: 16
+  contributor: 23
+  pullRequest: 122
+  issue: 247
+language:
+  Go: 50542
+  TypeScript: 11627
+  Makefile: 2598
+  CSS: 666
+  JavaScript: 645
+  HTML: 491
+totalBytes: 66569
+recent:
+  last30d:
+    since: 2026-11-22
+    release: 0
+    mergedPR: 0
+    openPR: 3
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last60d:
+    since: 2026-10-23
+    release: 0
+    mergedPR: 0
+    openPR: 3
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last90d:
+    since: 2026-09-23
+    release: 0
+    mergedPR: 0
+    openPR: 4
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last180d:
+    since: 2026-06-25
+    release: 0
+    mergedPR: 0
+    openPR: 4
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last360d:
+    since: 2025-12-27
+    release: 0
+    mergedPR: 0
+    openPR: 4
+    closedIssue: 0
+    openIssue: 0
+    commit: 0
+  last720d:
+    since: 2025-01-01
+    release: 0
+    mergedPR: 0
+    openPR: 5
+    closedIssue: 1
+    openIssue: 3
+    commit: 0
+total:
+  release: 16
+  mergedPR: 33
+  openPR: 50
+  closedIssue: 135
+  openIssue: 112
+  commit: 230
+---
+path: /home/runner/.x-repo/github.com/yudai/gotty
+collectedAt: 2026-12-22T06:31:55Z
+loc:
+  Go:
+    code: 8822
+    comments: 1667
+    blanks: 1568
+    files: 94
+  Json:
+    code: 2584
+    comments: 0
+    blanks: 0
+    files: 5
+  TypeScript:
+    code: 509
+    comments: 4
+    blanks: 88
+    files: 11
+  Happy:
+    code: 444
+    comments: 0
+    blanks: 47
+    files: 2
+  Python:
+    code: 309
+    comments: 2
+    blanks: 66
+    files: 2
+  Makefile:
+    code: 68
+    comments: 0
+    blanks: 29
+    files: 2
+  Yaml:
+    code: 68
+    comments: 6
+    blanks: 14
+    files: 3
+  JavaScript:
+    code: 39
+    comments: 77
+    blanks: 1
+    files: 2
+  Css:
+    code: 25
+    comments: 0
+    blanks: 1
+    files: 2
+  Html:
+    code: 16
+    comments: 0
+    blanks: 0
+    files: 1
+  Bash:
+    code: 14
+    comments: 1
+    blanks: 4
+    files: 1
+  Markdown:
+    code: 0
+    comments: 1833
+    blanks: 563
+    files: 15
+total:
+  code: 13115
+  comments: 3621
+  blanks: 2430
+  files: 140
+---
+
+---

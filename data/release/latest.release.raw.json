@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2739448,
       "digest": null,
-      "download_count": 846,
+      "download_count": 851,
       "created_at": "2017-08-08T08:34:48Z",
       "updated_at": "2017-08-08T08:34:48Z",
       "browser_download_url": "https://github.com/yudai/gotty/releases/download/v1.0.1/gotty_darwin_386.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 2906969,
       "digest": null,
-      "download_count": 8537,
+      "download_count": 8541,
       "created_at": "2017-08-08T08:34:48Z",
       "updated_at": "2017-08-08T08:34:48Z",
       "browser_download_url": "https://github.com/yudai/gotty/releases/download/v1.0.1/gotty_darwin_amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 2936530,
       "digest": null,
-      "download_count": 676,
+      "download_count": 680,
       "created_at": "2017-08-08T08:34:48Z",
       "updated_at": "2017-08-08T08:34:48Z",
       "browser_download_url": "https://github.com/yudai/gotty/releases/download/v1.0.1/gotty_freebsd_amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 2676483,
       "digest": null,
-      "download_count": 525,
+      "download_count": 529,
       "created_at": "2017-08-08T08:34:48Z",
       "updated_at": "2017-08-08T08:34:49Z",
       "browser_download_url": "https://github.com/yudai/gotty/releases/download/v1.0.1/gotty_freebsd_arm.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 2760156,
       "digest": null,
-      "download_count": 12728,
+      "download_count": 12732,
       "created_at": "2017-08-08T08:34:48Z",
       "updated_at": "2017-08-08T08:34:48Z",
       "browser_download_url": "https://github.com/yudai/gotty/releases/download/v1.0.1/gotty_linux_386.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 2950953,
       "digest": null,
-      "download_count": 714535,
+      "download_count": 714580,
       "created_at": "2017-08-08T08:34:48Z",
       "updated_at": "2017-08-08T08:34:48Z",
       "browser_download_url": "https://github.com/yudai/gotty/releases/download/v1.0.1/gotty_linux_amd64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 2667353,
       "digest": null,
-      "download_count": 25192,
+      "download_count": 25207,
       "created_at": "2017-08-08T08:34:48Z",
       "updated_at": "2017-08-08T08:34:48Z",
       "browser_download_url": "https://github.com/yudai/gotty/releases/download/v1.0.1/gotty_linux_arm.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 2927110,
       "digest": null,
-      "download_count": 574,
+      "download_count": 578,
       "created_at": "2017-08-08T08:34:48Z",
       "updated_at": "2017-08-08T08:34:48Z",
       "browser_download_url": "https://github.com/yudai/gotty/releases/download/v1.0.1/gotty_netbsd_amd64.tar.gz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 1182,
       "digest": null,
-      "download_count": 403,
+      "download_count": 404,
       "created_at": "2017-08-08T08:34:48Z",
       "updated_at": "2017-08-08T08:34:48Z",
       "browser_download_url": "https://github.com/yudai/gotty/releases/download/v1.0.1/SHA256SUMS"
